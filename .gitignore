@@ -1,0 +1,22 @@
+# Python và môi trường ảo
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Đầu ra được sinh lại; không bỏ qua CSV hoặc dữ liệu trong tests/
+/outputs/
+/outputs-*/
+
+# Tệp tạm của trình soạn thảo và hệ điều hành
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
