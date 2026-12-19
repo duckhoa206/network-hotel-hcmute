@@ -1,0 +1,18 @@
+# Python, môi trường ảo và cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Kết quả công cụ có thể sinh lại
+/tool/outputs/
+/tool/outputs-*/
+
+# Tệp tạm của hệ điều hành/trình soạn thảo
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+*~
