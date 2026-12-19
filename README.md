@@ -8,6 +8,7 @@
 |---|---|
 | `simulation/N06_FINAL.pkt` | Bản sao duy nhất từ `final/N06_FINAL.pkt`, 98.971 byte; đã đối chiếu SHA-256. Chưa kiểm thử mô hình trong phiên chuẩn bị bản nộp này. |
 | `tool/` | Mã nguồn, CSV nhóm, 24 test và 6 CSV lỗi mẫu; chạy độc lập bằng Python 3.12.6, 24/24 test đạt. Xem [hướng dẫn tool](tool/README.md). |
+| `tool/evidence/` | 9 ảnh minh chứng CLO4 của TV5: CSV, kiểm tra đầu vào, sinh IOS, chạy hợp lệ/lỗi và 23 test gốc; xem [danh mục và đối chiếu với bản 24 test](tool/evidence/README.md). |
 | `simulation/evidence/` | 8 ảnh TV1 về topology, VLAN/trunk, định tuyến, DHCP, tracert, Web và Email; xem [nội dung và giới hạn từng ảnh](simulation/evidence/README.md). Chưa xác minh liên hệ từng ảnh với phiên FINAL đang nộp. |
 | `configs/server/` | 6 ảnh cấu hình thật có nguồn từ bản bàn giao TV4; đã xem nội dung và kiểm tra mã băm. Chưa xác minh chúng phản ánh mô hình FINAL. |
 | `configs/routers/` | Đang trống: thiếu 2 bản running-config có căn cứ xuất từ FINAL. |

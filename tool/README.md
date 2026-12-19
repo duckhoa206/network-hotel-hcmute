@@ -103,6 +103,10 @@ Lỗi: Dòng 3: N06-SW-CORE Fa0/7 bị trùng cổng access.
 
 Hai ca lỗi không tạo thư mục đầu ra mới. Chương trình kiểm tra đầu vào trước khi ghi; bộ test còn kiểm tra giữ nguyên đầu ra đã có khi CSV sai và hoàn tác khi thay tệp bị lỗi.
 
+## Ảnh minh chứng của TV5
+
+Xem [9 ảnh và mô tả từng ảnh](evidence/README.md), gồm dữ liệu CSV, kiểm tra VLAN/cổng, sinh IOS, đầu ra REST và các lần chạy hợp lệ/lỗi. Ảnh unittest ghi lại **23 test gốc trên Python 3.12.10**; kết quả **24/24 trên Python 3.12.6** nêu ở trên là lần kiểm tra riêng của bản đóng gói sau khi bổ sung một ca kiểm tra trùng cổng.
+
 ## Phạm vi và giới hạn
 
 - Danh mục switch, tên VLAN và cổng access cố định theo dữ liệu Nhóm 06. CSV đúng cú pháp nhưng thiếu thành phần bắt buộc hoặc khác quy hoạch vẫn bị từ chối.
