@@ -1,0 +1,5 @@
+! CHƯA CÓ BẢN XUẤT RUNNING-CONFIG
+! Thiết bị: N06-SW-F3
+! Mở thiết bị trong simulation/N06_FINAL.pkt, chạy enable rồi show running-config.
+! Thay toàn bộ nội dung tệp này bằng output đầy đủ đến dòng end.
+! Đây là tệp khung, không phải cấu hình thiết bị.

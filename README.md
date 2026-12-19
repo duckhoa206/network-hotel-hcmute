@@ -6,9 +6,8 @@
 
 ![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0.1-049FD9?logo=cisco&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
-![Trạng thái](https://img.shields.io/badge/Trạng_thái-Hoàn_thành-2ea44f)
 
-[**Báo cáo PDF**](report/N06%20-%20BÁO%20CÁO%20BÀI%20TẬP%20LỚN.pdf) · [**Mô hình Packet Tracer**](simulation/N06_FINAL.pkt) · [**Video demo & Slide**](https://drive.google.com/drive/u/5/folders/1l2Q387QROmzp0sUdVUFfaHnpxLQZRSmi) · [**Ảnh minh chứng**](configs/README.md)
+[**Báo cáo PDF**](report/N06%20-%20BÁO%20CÁO%20BÀI%20TẬP%20LỚN.pdf) · [**Mô hình Packet Tracer**](simulation/N06_FINAL.pkt) · [**Video demo & Slide**](https://drive.google.com/drive/u/5/folders/1l2Q387QROmzp0sUdVUFfaHnpxLQZRSmi)
 
 </div>
 
@@ -34,8 +33,6 @@ Giảng viên hướng dẫn: **ThS. Đỗ Minh Hậu**
 
 Xây dựng mô hình mạng khách sạn 5 tầng và khu nhà hàng bằng Cisco Packet Tracer. Hệ thống phân chia VLAN theo khu vực/chức năng, kết nối qua 2 router và 7 switch, cung cấp các dịch vụ mạng tập trung trên Server.
 
-**Trạng thái: đã hoàn thành các hạng mục của đề tài theo bản bàn giao của nhóm**, gồm thiết kế, cấu hình, kiểm thử, công cụ Python, báo cáo, slide và video demo.
-
 | Hạng mục | Nội dung |
 |---|---|
 | Thiết kế | Sơ đồ mạng, quy hoạch địa chỉ IPv4/IPv6 và phân chia VLAN. |
@@ -48,9 +45,9 @@ Xây dựng mô hình mạng khách sạn 5 tầng và khu nhà hàng bằng Cis
 
 ## Sơ đồ hệ thống
 
-![Sơ đồ mạng khách sạn Nhóm 06](configs/topology.png)
+![Sơ đồ mạng khách sạn Nhóm 06](evidence/topology.png)
 
-Xem [ảnh cấu hình và kết quả kiểm thử](configs/README.md) để tra cứu theo thiết bị và dịch vụ.
+Xem [ảnh cấu hình và kết quả kiểm thử](evidence/README.md) để tra cứu theo thiết bị và dịch vụ.
 
 ## Cấu trúc repository
 
@@ -60,12 +57,10 @@ Xem [ảnh cấu hình và kết quả kiểm thử](configs/README.md) để tr
 ├── simulation/
 │   └── N06_FINAL.pkt       # Mô hình mạng hoàn chỉnh
 ├── configs/
-│   ├── topology.png       # Sơ đồ toàn mạng
-│   ├── switches/          # VLAN và trunk
-│   ├── routers/           # Định tuyến và ping
-│   ├── server/            # IP và các dịch vụ Server
-│   ├── clients/           # DHCP, tracert, Web, Email
-│   └── tool/              # Ảnh kết quả sinh cấu hình
+│   ├── routers/           # 2 bản running-config từ TV3
+│   ├── switches/          # 7 tệp khung chờ xuất running-config
+│   └── server/            # 01_IP, 02_DHCP, 03_DNS, 04_HTTP, 05_EMAIL
+├── evidence/              # Topology và ảnh minh chứng theo nhóm
 ├── tool/
 │   ├── main.py            # Chương trình Python
 │   ├── hotel_vlans.csv    # Dữ liệu quy hoạch VLAN
@@ -87,5 +82,7 @@ python -X utf8 -m unittest discover -s tests -v
 ```
 
 Lệnh đầu sinh 7 tệp cấu hình vào `tool/outputs/`; lệnh sau chạy bộ kiểm thử. Không cần cài thư viện ngoài. Xem [hướng dẫn tool](tool/README.md) và [minh chứng TV5](tool/evidence/README.md).
+
+**Cấu hình thiết bị:** xem [configs/](configs/README.md). Hai bản router lấy từ bàn giao TV3; bảy tệp switch hiện là khung chờ xuất `show running-config` từ FINAL.
 
 **Tài liệu:** đọc báo cáo PDF qua liên kết đầu trang; bản Word nằm trong `report/`. Slide và video demo được lưu trên Google Drive của nhóm.
