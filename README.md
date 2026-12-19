@@ -7,7 +7,7 @@
 ![Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-9.0.1-049FD9?logo=cisco&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 
-[**Báo cáo PDF**](report/N06%20-%20BÁO%20CÁO%20BÀI%20TẬP%20LỚN.pdf) · [**Mô hình Packet Tracer**](simulation/N06_FINAL.pkt) · [**Video demo & Slide**](https://drive.google.com/drive/u/5/folders/1l2Q387QROmzp0sUdVUFfaHnpxLQZRSmi)
+[**Báo cáo PDF**](report/N06%20-%20BÁO%20CÁO%20BÀI%20TẬP%20LỚN.pdf) · [**Mô hình Packet Tracer**](simulation/N06_FINAL.pkt) · [**Video demo**](https://drive.google.com/drive/folders/1l2Q387QROmzp0sUdVUFfaHnpxLQZRSmi) · [**Slide**](https://www.canva.com/design/DAHeLCMsang/KnBmrN7wWL-7UklQB93uZQ/edit)
 
 </div>
 
@@ -55,10 +55,10 @@ Xem [ảnh cấu hình và kết quả kiểm thử](evidence/README.md) để t
 .
 ├── README.md
 ├── simulation/
-│   └── N06_FINAL.pkt       # Mô hình mạng hoàn chỉnh
+│   └── N06_FINAL.pkt       # Mô hình mạng nộp bài
 ├── configs/
-│   ├── routers/           # 2 bản running-config từ TV3
-│   ├── switches/          # 7 tệp khung chờ xuất running-config
+│   ├── routers/           # 2 bản running-config router
+│   ├── switches/          # 7 bản running-config switch
 │   └── server/            # 01_IP, 02_DHCP, 03_DNS, 04_HTTP, 05_EMAIL
 ├── evidence/              # Topology và ảnh minh chứng theo nhóm
 ├── tool/
@@ -83,6 +83,10 @@ python -X utf8 -m unittest discover -s tests -v
 
 Lệnh đầu sinh 7 tệp cấu hình vào `tool/outputs/`; lệnh sau chạy bộ kiểm thử. Không cần cài thư viện ngoài. Xem [hướng dẫn tool](tool/README.md) và [minh chứng TV5](tool/evidence/README.md).
 
-**Cấu hình thiết bị:** xem [configs/](configs/README.md). Hai bản router lấy từ bàn giao TV3; bảy tệp switch hiện là khung chờ xuất `show running-config` từ FINAL.
+**Cấu hình thiết bị:** xem [configs/](configs/README.md), gồm 2 bản running-config router, 7 bản running-config switch và 5 ảnh cấu hình Server. Các tệp lệnh do tool sinh được lưu riêng trong `tool/outputs/`.
 
-**Tài liệu:** đọc báo cáo PDF qua liên kết đầu trang; bản Word nằm trong `report/`. Slide và video demo được lưu trên Google Drive của nhóm.
+**Tài liệu:** báo cáo tổng hợp có 35 trang PDF; bản Word nằm trong `report/`. Slide Canva gồm 17 trang; video trên Google Drive dài 5 phút 35 giây. Hai liên kết được tách riêng ở đầu trang và trong [tệp liên kết](report/video_demo+slides.txt).
+
+**Kết quả CLO4:** bản hiện tại đạt 24/24 test, gồm 23 test gốc và một test bổ sung về xung đột VLAN trên cùng cổng. Các ảnh, báo cáo và slide ghi 23/23 là kết quả của bộ test gốc; xem [ghi chú minh chứng](tool/evidence/README.md).
+
+**Đối chiếu trước khi nộp:** cần mở chính `simulation/N06_FINAL.pkt` trong Packet Tracer 9.0.1, đối chiếu 9 bản running-config và ảnh Server với mô hình này. Ảnh DHCP cho thấy đủ 10 pool, nhưng chưa đọc rõ toàn bộ subnet mask của 9 pool không được chọn. Cần kiểm tra các mask đó trong mô hình, quyền xem slide bằng phiên không đăng nhập và nội dung/âm thanh toàn bộ video.
